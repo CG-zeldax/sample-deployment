@@ -82,7 +82,7 @@ function Hero() {
         <Grid item md={10} lg={8} mx="auto">
           <LabelWrapper color="success">Version 2.0.0</LabelWrapper>
           <TypographyH1 sx={{ mb: 2 }} variant="h1">
-            Tokyo Free White React Typescript Admin Dashboard
+            {/* Tokyo Free White React Typescript Admin Dashboard */}
           </TypographyH1>
           <TypographyH2
             sx={{ lineHeight: 1.5, pb: 4 }}
@@ -90,9 +90,9 @@ function Hero() {
             color="text.secondary"
             fontWeight="normal"
           >
-            High performance React template built with lots of powerful
+            {/* High performance React template built with lots of powerful
             Material-UI components across multiple product niches for fast &
-            perfect apps development processes
+            perfect apps development processes */}
           </TypographyH2>
           <Button
             component={RouterLink}
